@@ -1,0 +1,77 @@
+---
+import { siteConfig } from "../config";
+
+const impact = siteConfig.impact;
+---
+
+<section id="impact" class="p-8 sm:p-12 md:p-16 lg:p-24">
+  <div class="mx-auto max-w-6xl">
+
+    <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-16 items-start">
+
+      <!-- Section heading -->
+      <div class="lg:col-span-4">
+        <h2 class="text-3xl sm:text-4xl md:text-5xl font-bold text-gray-800">
+          {impact.heading}
+        </h2>
+
+        <div
+          class="w-16 h-1 mt-6 rounded-full"
+          style={`background-color: ${siteConfig.accentColor}`}
+        ></div>
+      </div>
+
+      <!-- Impact description and metrics -->
+      <div class="lg:col-span-8 space-y-8">
+
+        <p class="text-lg sm:text-xl leading-relaxed text-gray-600">
+          {impact.description}
+        </p>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+          {impact.metrics.map((metric) => (
+            <div class="p-6 sm:p-8 bg-gray-50 border border-gray-200 rounded-xl">
+              <p
+                class="text-3xl sm:text-4xl font-bold"
+                style={`color: ${siteConfig.accentColor}`}
+              >
+                {metric.value}
+              </p>
+
+              <h3 class="mt-3 text-lg font-semibold text-gray-800">
+                {metric.label}
+              </h3>
+
+              <p class="mt-2 text-sm leading-relaxed text-gray-600">
+                {metric.description}
+              </p>
+            </div>
+          ))}
+        </div>
+
+        <!-- Intended outcomes -->
+        <div class="pt-4">
+          <h3 class="text-xl font-bold text-gray-800 mb-5">
+            {impact.outcomesHeading}
+          </h3>
+
+          <div class="space-y-4">
+            {impact.outcomes.map((outcome) => (
+              <div class="flex items-start gap-4">
+                <div
+                  class="mt-2 w-2 h-2 rounded-full shrink-0"
+                  style={`background-color: ${siteConfig.accentColor}`}
+                ></div>
+
+                <p class="text-base sm:text-lg leading-relaxed text-gray-600">
+                  {outcome}
+                </p>
+              </div>
+            ))}
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </div>
+</section>

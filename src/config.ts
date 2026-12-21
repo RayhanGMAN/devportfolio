@@ -1,60 +1,278 @@
 export const siteConfig = {
-  name: "Rayhan Garuthman",
-  title: "High School Student",
-  description: "Portfolio website of Rayhan Garuthman",
+  // ==========================================
+  // GENERAL WEBSITE INFORMATION
+  // ==========================================
+
+  name: "PROJECT LEMON",
+  title: "YOUR PROJECT TITLE",
+  description: "YOUR WEBSITE DESCRIPTION",
   accentColor: "#1db6d8",
+
   social: {
-    email: "rayhangaruthman@gmail.com",
-    linkedin: "",
-    twitter: "",
-    github: "https://github.com/RayhanGMAN",
+    email: "YOUR EMAIL",
+    linkedin: "YOUR LINKEDIN URL",
+    github: "YOUR GITHUB URL",
   },
-  aboutMe:
-    "I am a high school student with a passion for technology and programming. I enjoy building small projects with python, designing new applications, and exploring new technologies. In my free time, I like to play basketball, read books, and explore new programming languages to learn.",
-  skills: ["Python", "HTML", "CSS"],
-  projects: [
-    {
-      name: "Basic RPG Game",
-      description:
-        "A simple text-based RPG game built using Python, featuring character creation, combat mechanics, and an interactive quest system.",
-      link: "https://github.com/RayhanGMAN/rpg-game.git",
-      skills: ["Python"],
-    },
-  ],
-  experience: [
-    {
-      title: "Hamilton Speech and Debate",
-      dateRange: "2025 - Present",
-      bullets: [
-        "Participated in Big Questions Debate",
-        "Placed in the Arizona District tournament and the AIA State tournament for Big Questions Debate.",
-      ],
-    },
-    {
-      title: "Volunteer Work",
-      dateRange: "2025 - Present",
-      bullets: [
-        "25 + hours of community service through the American Red Cross, local park and school events, and speech and debate events.",
-        "Member of the National Honor Society, preparing to contribute through volunteer service and peer tutoring.",
-      ],
-    },
-    {
-      title: "Hobbies and Extracurricular Activities",
-      bullets: [
-        "I play recreational league basketball and participate in local games.",
-        "I have played the indian classical tabla for 5 years and the clarinet as well.",
-        "I enjoy reading science fiction and classical literature.",
-      ],
-    },
-  ],
-  education: [
-    {
-      school: "Hamilton High School",
-      dateRange: "2025 - current",
-      achievements: [
-        "Honors with distinction 4.0 GPA",
-        "Freshman student of the Year for mathematics",
-      ],
-    },
-  ],
+
+  // ==========================================
+  // HEADER NAVIGATION
+  // ==========================================
+
+  header: {
+    navigation: [
+      { label: "Home", href: "#home" },
+      { label: "Problem", href: "#problem" },
+      { label: "Innovation", href: "#innovation" },
+      { label: "Validation", href: "#validation" },
+      { label: "Impact", href: "#impact" },
+      { label: "Team", href: "#team" },
+    ],
+  },
+
+  // ==========================================
+  // HERO SECTION
+  // ==========================================
+
+  hero: {
+    tagline: "YOUR TAGLINE",
+    title: "Rethinking Newborn Jaundice Screening",
+    highlight: "--Original Optical Innovation--",
+    subtitle: "Low-cost, non-invasive bilirubinometer prototype",
+    description: "An introduction to the problem, our approach, and the biomedical engineering behind project LEMON",
+
+    primaryButton: "Explore the Innovation",
+    secondaryButton: "The Research",
+    bottomText: "ENGINEERING AN ACCESSIBLE APPROACH TO JAUNDICE SCREENING GLOBALLY",
+
+    visualHeading: "YOUR VISUAL HEADING",
+    visualDescription: "YOUR VISUAL DESCRIPTION",
+
+    featureOneLabel: "YOUR FIRST FEATURE LABEL",
+    featureOne: "YOUR FIRST FEATURE",
+
+    featureTwoLabel: "YOUR SECOND FEATURE LABEL",
+    featureTwo: "YOUR SECOND FEATURE",
+
+    imageCaption: "YOUR IMAGE CAPTION",
+  },
+
+  // ==========================================
+  // PROBLEM SECTION
+  // ==========================================
+
+  problem: {
+    heading: "YOUR PROBLEM HEADING",
+
+    paragraphs: [
+      "YOUR FIRST PARAGRAPH",
+      "YOUR SECOND PARAGRAPH",
+      "YOUR THIRD PARAGRAPH",
+    ],
+  },
+
+  // ==========================================
+  // INNOVATION SECTION
+  // ==========================================
+
+  innovation: {
+    heading: "YOUR INNOVATION HEADING",
+
+    cards: [
+      {
+        title: "YOUR FIRST INNOVATION TITLE",
+        description: "YOUR FIRST INNOVATION DESCRIPTION",
+        skills: [
+          "YOUR FIRST FEATURE",
+          "YOUR SECOND FEATURE",
+          "YOUR THIRD FEATURE",
+        ],
+      },
+      {
+        title: "YOUR SECOND INNOVATION TITLE",
+        description: "YOUR SECOND INNOVATION DESCRIPTION",
+        skills: [
+          "YOUR FIRST FEATURE",
+          "YOUR SECOND FEATURE",
+        ],
+      },
+      {
+        title: "YOUR THIRD INNOVATION TITLE",
+        description: "YOUR THIRD INNOVATION DESCRIPTION",
+        skills: [
+          "YOUR FIRST FEATURE",
+          "YOUR SECOND FEATURE",
+        ],
+      },
+    ],
+  },
+
+  // ==========================================
+  // TECHNOLOGY SECTION
+  // ==========================================
+
+  technology: {
+    heading: "YOUR TECHNOLOGY HEADING",
+
+    components: [
+      {
+        title: "YOUR FIRST COMPONENT",
+        subtitle: "YOUR FIRST COMPONENT SUBTITLE",
+        description: "YOUR FIRST COMPONENT DESCRIPTION",
+        features: [
+          "YOUR FIRST FEATURE",
+          "YOUR SECOND FEATURE",
+        ],
+      },
+      {
+        title: "YOUR SECOND COMPONENT",
+        subtitle: "YOUR SECOND COMPONENT SUBTITLE",
+        description: "YOUR SECOND COMPONENT DESCRIPTION",
+        features: [
+          "YOUR FIRST FEATURE",
+          "YOUR SECOND FEATURE",
+        ],
+      },
+      {
+        title: "YOUR THIRD COMPONENT",
+        subtitle: "YOUR THIRD COMPONENT SUBTITLE",
+        description: "YOUR THIRD COMPONENT DESCRIPTION",
+        features: [
+          "YOUR FIRST FEATURE",
+          "YOUR SECOND FEATURE",
+        ],
+      },
+    ],
+  },
+
+  // ==========================================
+  // VALIDATION SECTION
+  // ==========================================
+
+  validation: {
+    heading: "YOUR VALIDATION HEADING",
+
+    stages: [
+      {
+        title: "YOUR FIRST VALIDATION STAGE",
+        category: "YOUR CATEGORY",
+        description: "YOUR DESCRIPTION",
+        results: [
+          "YOUR FIRST RESULT",
+          "YOUR SECOND RESULT",
+        ],
+      },
+      {
+        title: "YOUR SECOND VALIDATION STAGE",
+        category: "YOUR CATEGORY",
+        description: "YOUR DESCRIPTION",
+        results: [
+          "YOUR FIRST RESULT",
+          "YOUR SECOND RESULT",
+        ],
+      },
+      {
+        title: "YOUR THIRD VALIDATION STAGE",
+        category: "YOUR CATEGORY",
+        description: "YOUR DESCRIPTION",
+        results: [
+          "YOUR FIRST RESULT",
+          "YOUR SECOND RESULT",
+        ],
+      },
+    ],
+  },
+
+  // ==========================================
+  // IMPACT SECTION
+  // ==========================================
+
+  impact: {
+    heading: "YOUR IMPACT HEADING",
+    description: "YOUR IMPACT DESCRIPTION",
+
+    metrics: [
+      {
+        value: "YOUR VALUE",
+        label: "YOUR FIRST METRIC",
+        description: "YOUR METRIC DESCRIPTION",
+      },
+      {
+        value: "YOUR VALUE",
+        label: "YOUR SECOND METRIC",
+        description: "YOUR METRIC DESCRIPTION",
+      },
+    ],
+
+    outcomesHeading: "YOUR OUTCOMES HEADING",
+
+    outcomes: [
+      "YOUR FIRST OUTCOME",
+      "YOUR SECOND OUTCOME",
+      "YOUR THIRD OUTCOME",
+    ],
+  },
+
+  // ==========================================
+  // TEAM SECTION
+  // ==========================================
+
+  team: {
+    heading: "YOUR TEAM HEADING",
+    missionHeading: "YOUR MISSION HEADING",
+    mission: "YOUR TEAM MISSION",
+
+    members: [
+      {
+        name: "Ethan Ma",
+        role: "YOUR ROLE",
+        description: "lead",
+      },
+      {
+        name: "Ethan Hum",
+        role: "YOUR ROLE",
+        description: "the engineer",
+      },
+      {
+        name: "Rayhan Garuthman",
+        role: "YOUR ROLE",
+        description: "The pure goat",
+      },
+    ],
+  },
+
+  // ==========================================
+  // CONTACT SECTION
+  // ==========================================
+
+  contact: {
+    heading: "YOUR CONTACT HEADING",
+    description: "YOUR CONTACT DESCRIPTION",
+    email: "YOUR EMAIL",
+
+    additionalLinks: [
+      {
+        label: "YOUR LINK LABEL",
+        url: "YOUR URL",
+      },
+    ],
+  },
+
+  // ==========================================
+  // FOOTER
+  // ==========================================
+
+  footer: {
+    navigation: [
+      { label: "Problem", href: "#problem" },
+      { label: "Innovation", href: "#innovation" },
+      { label: "Validation", href: "#validation" },
+      { label: "Impact", href: "#impact" },
+      { label: "Team", href: "#team" },
+      { label: "Contact", href: "#contact" },
+    ],
+
+    referencesLabel: "YOUR REFERENCES LABEL",
+    copyright: "YOUR COPYRIGHT TEXT",
+  },
+
 };

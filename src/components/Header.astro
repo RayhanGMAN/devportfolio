@@ -1,9 +1,5 @@
 ---
 import { siteConfig } from "../config";
-
-const hasProjects = siteConfig.projects && siteConfig.projects.length > 0;
-const hasExperience = siteConfig.experience && siteConfig.experience.length > 0;
-const hasEducation = siteConfig.education && siteConfig.education.length > 0;
 ---
 
 <header
@@ -12,62 +8,95 @@ const hasEducation = siteConfig.education && siteConfig.education.length > 0;
 >
   <nav class="max-w-7xl mx-auto px-8 py-4">
     <ul class="flex items-center gap-8 justify-center">
-      <li>
-        <a
-          href="#about"
-          class="text-gray-700 hover:text-black transition-colors font-medium"
-        >
-          About
-        </a>
-      </li>
-      {
-        hasProjects && (
-          <li>
-            <a
-              href="#projects"
-              class="text-gray-700 hover:text-black transition-colors font-medium"
-            >
-              Projects
-            </a>
-          </li>
-        )
-      }
-      {
-        hasExperience && (
-          <li>
-            <a
-              href="#experience"
-              class="text-gray-700 hover:text-black transition-colors font-medium"
-            >
-              Experience
-            </a>
-          </li>
-        )
-      }
-      {
-        hasEducation && (
-          <li>
-            <a
-              href="#education"
-              class="text-gray-700 hover:text-black transition-colors font-medium"
-            >
-              Education
-            </a>
-          </li>
-        )
-      }
+      {siteConfig.header.navigation.map((item) => (
+        <li>
+          <a
+            href={item.href}
+            class="text-gray-700 hover:text-black transition-colors font-medium"
+          >
+            {item.label}
+          </a>
+        </li>
+      ))}
     </ul>
+    
+    <button
+    id="theme-toggle"
+    type="button"
+    aria-label="Switch color theme"
+    class="absolute right-8 p-2 rounded-full border border-gray-300 hover:bg-gray-100 transition"
+    >
+    <!-- Sun icon -->
+      <svg
+        id="sun-icon"
+        xmlns="http://www.w3.org/2000/svg"
+        width="20"
+        height="20"
+        viewBox="0 0 24 24"
+        fill="none"
+        stroke="currentColor"
+        stroke-width="2"
+        stroke-linecap="round"
+      >
+        <circle cx="12" cy="12" r="4"></circle>
+        <path d="M12 2v2m0 16v2M4.93 4.93l1.42 1.42m11.3 11.3 1.42 1.42M2 12h2m16 0h2M4.93 19.07l1.42-1.42m11.3-11.3 1.42-1.42"></path>
+      </svg>
+
+      <!-- Moon icon -->
+      <svg
+        id="moon-icon"
+        xmlns="http://www.w3.org/2000/svg"
+        width="20"
+        height="20"
+        viewBox="0 0 24 24"
+        fill="none"
+        stroke="currentColor"
+        stroke-width="2"
+        stroke-linecap="round"
+        class="hidden"
+      >
+        <path d="M20.985 12.486a9 9 0 1 1-9.473-9.472c.405-.022.617.46.402.803a6.5 6.5 0 0 0 8.268 8.268c.344-.215.825-.003.803.401"></path>
+      </svg>
+    </button>
   </nav>
 </header>
 
 <script>
   window.addEventListener("scroll", () => {
     const header = document.getElementById("header");
+
     if (window.scrollY > 100) {
       header?.classList.add("bg-white/80", "backdrop-blur-sm");
     } else {
       header?.classList.remove("bg-white/80", "backdrop-blur-sm");
     }
+  });
+
+  const button = document.getElementById("theme-toggle");
+  const sun = document.getElementById("sun-icon");
+  const moon = document.getElementById("moon-icon");
+
+  function setTheme(theme: string) {
+    document.documentElement.classList.toggle("dark", theme === "dark");
+
+    sun?.classList.toggle("hidden", theme === "dark");
+    moon?.classList.toggle("hidden", theme !== "dark");
+
+    localStorage.setItem("theme", theme);
+  }
+
+  const savedTheme = localStorage.getItem("theme");
+
+  setTheme(
+    savedTheme ??
+      (window.matchMedia("(prefers-color-scheme: dark)").matches
+        ? "dark"
+        : "light")
+  );
+
+  button?.addEventListener("click", () => {
+    const isDark = document.documentElement.classList.contains("dark");
+    setTheme(isDark ? "light" : "dark");
   });
 </script>
 

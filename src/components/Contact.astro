@@ -1,0 +1,55 @@
+---
+import { siteConfig } from "../config";
+
+const contact = siteConfig.contact;
+---
+
+<section id="contact" class="p-8 sm:p-12 md:p-16 lg:p-24">
+  <div class="mx-auto max-w-6xl">
+    <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-16 items-start">
+
+      <!-- Section heading -->
+      <div class="lg:col-span-4">
+        <h2 class="text-3xl sm:text-4xl md:text-5xl font-bold text-gray-800">
+          {contact.heading}
+        </h2>
+
+        <div
+          class="w-16 h-1 mt-6 rounded-full"
+          style={`background-color: ${siteConfig.accentColor}`}
+        ></div>
+      </div>
+
+      <!-- Contact information -->
+      <div class="lg:col-span-8 space-y-6">
+        <p class="text-lg sm:text-xl leading-relaxed text-gray-600">
+          {contact.description}
+        </p>
+
+        {contact.email && (
+          <a
+            href={`mailto:${contact.email}`}
+            class="inline-flex items-center gap-3 text-lg font-semibold transition-colors hover:opacity-70"
+            style={`color: ${siteConfig.accentColor}`}
+          >
+            {contact.email}
+          </a>
+        )}
+
+        {contact.additionalLinks.map((link) => (
+          <div>
+            <a
+              href={link.url}
+              target="_blank"
+              rel="noopener noreferrer"
+              class="text-base text-gray-600 underline underline-offset-4 hover:text-gray-900"
+            >
+              {link.label}
+            </a>
+          </div>
+        ))}
+      </div>
+
+    </div>
+  </div>
+</section>

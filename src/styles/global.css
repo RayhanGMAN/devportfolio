@@ -1,5 +1,105 @@
 @import "tailwindcss";
 
+/* MAIN WEBSITE FONT */
 body {
   font-family: 'IBM Plex Mono', monospace;
+  background-color: #ffffff;
+  color: #111827;
+}
+
+/* SMOOTH THEME TRANSITIONS */
+html,
+body,
+header,
+section,
+footer,
+nav,
+div,
+p,
+h1,
+h2,
+h3,
+a,
+button {
+  transition: background-color 0.3s ease,
+              color 0.3s ease,
+              border-color 0.3s ease;
+}
+
+/* DARK MODE */
+html.dark body {
+  background-color: #0b1220;
+  color: #e5e7eb;
+}
+
+/* DARK MODE BACKGROUNDS */
+html.dark .bg-white,
+html.dark .bg-gray-50,
+html.dark .bg-gray-100,
+html.dark .bg-slate-50 {
+  background-color: #111c2e;
+}
+
+/* DARK MODE TEXT */
+html.dark .text-gray-900,
+html.dark .text-gray-800,
+html.dark .text-gray-700,
+html.dark .text-black {
+  color: #f1f5f9;
+}
+
+html.dark .text-gray-600,
+html.dark .text-gray-500 {
+  color: #cbd5e1;
+}
+
+/* DARK MODE BORDERS */
+html.dark .border-gray-100,
+html.dark .border-gray-200,
+html.dark .border-gray-300 {
+  border-color: #334155;
+}
+
+/* DARK MODE BUTTON */
+html.dark #theme-toggle {
+  color: #facc15;
+  border-color: #475569;
+}
+
+html.dark #theme-toggle:hover {
+  background-color: #1e293b;
+}
+
+html.dark #home h1,
+html.dark #home h2,
+html.dark #home h3,
+html.dark #home .text-gray-900,
+html.dark #home .text-gray-800,
+html.dark #home .text-gray-700,
+html.dark #home .text-black {
+  color: #ffffff !important;
+}
+
+html.dark #home p {
+  color: #e2e8f0 !important;
+}
+
+#home,
+#problem,
+#innovation,
+#technology,
+#validation,
+#impact,
+#team,
+#contact {
+  min-height: 100vh;
+  scroll-margin-top: 80px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+/* SMOOTH NAVIGATION */
+html {
+  scroll-behavior: smooth;
 }
