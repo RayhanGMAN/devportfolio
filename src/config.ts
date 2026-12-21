@@ -235,7 +235,7 @@ export const siteConfig = {
       {
         name: "Rayhan Garuthman",
         role: "YOUR ROLE",
-        description: "The pure goat",
+        description: "The goat",
       },
     ],
   },
