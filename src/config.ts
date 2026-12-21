@@ -64,9 +64,9 @@ export const siteConfig = {
     heading: "YOUR PROBLEM HEADING",
 
     paragraphs: [
-      "YOUR FIRST PARAGRAPH",
-      "YOUR SECOND PARAGRAPH",
-      "YOUR THIRD PARAGRAPH",
+      "Larppp",
+      "Larpppp",
+      "Larpppp",
     ],
   },
 
@@ -82,9 +82,9 @@ export const siteConfig = {
         title: "YOUR FIRST INNOVATION TITLE",
         description: "YOUR FIRST INNOVATION DESCRIPTION",
         skills: [
-          "YOUR FIRST FEATURE",
-          "YOUR SECOND FEATURE",
-          "YOUR THIRD FEATURE",
+          "meow",
+          "meow",
+          "me",
         ],
       },
       {
