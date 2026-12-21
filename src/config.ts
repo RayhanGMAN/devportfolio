@@ -34,7 +34,7 @@ export const siteConfig = {
   // ==========================================
 
   hero: {
-    tagline: "YOUR TAGLINE",
+    tagline: "Bioengineering - Making a Difference",
     title: "Rethinking Newborn Jaundice Screening",
     highlight: "--Original Optical Innovation--",
     subtitle: "Low-cost, non-invasive bilirubinometer prototype",
@@ -217,25 +217,25 @@ export const siteConfig = {
   // ==========================================
 
   team: {
-    heading: "YOUR TEAM HEADING",
-    missionHeading: "YOUR MISSION HEADING",
-    mission: "YOUR TEAM MISSION",
+    heading: "Project LEMON",
+    missionHeading: "",
+    mission: "Join us in our mission to make jaundice screening accessible and affordable for all newborns worldwide.",
 
     members: [
       {
         name: "Ethan Ma",
-        role: "YOUR ROLE",
-        description: "lead",
+        role: "Project Lead",
+        description: "Coordinating hardware and software development, as well as project direction",
       },
       {
         name: "Ethan Hum",
-        role: "YOUR ROLE",
-        description: "the engineer",
+        role: "CAD Specialist",
+        description: "Manages the CAD and 3D engineering of the device",
       },
       {
         name: "Rayhan Garuthman",
-        role: "YOUR ROLE",
-        description: "The goat",
+        role: "Software Engineer/Analytics Specialist",
+        description: "Responsible for the software development and data analytics of the device",
       },
     ],
   },
